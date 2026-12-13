@@ -10,5 +10,5 @@
 
 - Làm được 0 bài:
 - Làm thêm sau cuộc thi:
-  -[hackvohantienBIDV](./RE/hackvohantienBIDV.md)
+  - [hackvohantienBIDV](./RE/hackvohantienBIDV.md)
 ---
