@@ -39,7 +39,11 @@
 
 <img width="2560" height="1920" alt="bus_stop_1" src="https://github.com/user-attachments/assets/21d9e676-1374-4497-b08f-d2b14e25415d" />
 
+<div align="center">
+
 *Hình ảnh Bus stop 1*
+
+</div>
 
 - Những điểm giống nhau:
   - Ghế đá VNPay
