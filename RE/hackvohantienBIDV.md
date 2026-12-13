@@ -72,4 +72,4 @@ print(p2)
 ***=> Tìm được phần còn lai là `1t3_m0n3y`***\
 <br>
 
-***=> Flag: `W1{3z_1nf1n1t3_m0n3y}`***
+**=> Flag: `W1{3z_1nf1n1t3_m0n3y}`**
