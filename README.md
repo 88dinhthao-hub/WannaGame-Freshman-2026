@@ -35,7 +35,7 @@
 
 <img width="1082" height="711" alt="image" src="https://github.com/user-attachments/assets/1ca57275-39c4-417c-91ad-5a1ce2dde370" />
 <div align="center">
-*Hình ảnh nhà chờ xe buýt ở công viên Gia Định*
+Hình ảnh nhà chờ xe buýt ở công viên Gia Định
 </div>
 
 
@@ -43,7 +43,7 @@
 <img width="2560" height="1920" alt="bus_stop_1" src="https://github.com/user-attachments/assets/21d9e676-1374-4497-b08f-d2b14e25415d" />
 
 <div align="center">
-*Hình ảnh Bus stop 1*
+Hình ảnh Bus stop 1
 </div>
 
 - Những điểm giống nhau:
@@ -55,7 +55,7 @@
 <img width="689" height="148" alt="image" src="https://github.com/user-attachments/assets/3cf4d1be-fef0-481f-8764-78e4b6b1bd01" />
 
 - Tìm kiếm theo địa chỉ trên ta có kết quả:
-<img width="2551" height="1305" alt="image" src="https://github.com/user-attachments/assets/9cee7c60-3496-41ce-b34c-dacfd0bc446c" />
+<img width="1037" height="200" alt="image" src="https://github.com/user-attachments/assets/35094d82-ab4a-4a26-b9b9-cad9dc997766" />
 
 
 => Tên của trạm xe buýt là Cuối Công Viên Gia Định
@@ -88,6 +88,7 @@
 
 
 - Đây là hồ Qingshan ở Hangzhou
-  <img width="668" height="496" alt="image" src="https://github.com/user-attachments/assets/7b2b4fe9-f6fb-4034-8a1c-7150bbdec2ce" />
+  
+<img width="668" height="496" alt="image" src="https://github.com/user-attachments/assets/7b2b4fe9-f6fb-4034-8a1c-7150bbdec2ce" />
 
 - Flag: `W1{hangzhou_qiangshang_lake}`
