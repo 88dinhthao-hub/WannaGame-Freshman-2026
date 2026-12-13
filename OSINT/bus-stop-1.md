@@ -2,7 +2,8 @@
 
 **Đề bài:**
 <img width="1105" height="298" alt="image" src="https://github.com/user-attachments/assets/fd2fe0e4-c0c0-4e9c-bec3-29241bba79e1" />
-<img width="2560" height="1920" alt="bus_stop_1" src="https://github.com/user-attachments/assets/c47b009f-6fe0-4579-82e2-285d7f312f7d" />
+<img width="2560" height="1920" alt="bus_stop_1" src="https://github.com/user-attachments/assets/c47b009f-6fe0-4579-82e2-285d7f312f7d" />\
+<br>
 
 
 - Đầu tiên đưa vào web [Exifdata.com](http://exifdata.com) để kiểm tra xem có tra ra được vị trí từ hình không.
