@@ -50,7 +50,8 @@
 <img width="689" height="148" alt="image" src="https://github.com/user-attachments/assets/3cf4d1be-fef0-481f-8764-78e4b6b1bd01" />
 
 - Tìm kiếm theo địa chỉ trên ta có kết quả:
-<img width="685" height="332" alt="image" src="https://github.com/user-attachments/assets/7e413008-1d64-4c03-b5d9-2a2662cc992c" />
+<img width="2551" height="1305" alt="image" src="https://github.com/user-attachments/assets/9cee7c60-3496-41ce-b34c-dacfd0bc446c" />
+
 
 => Tên của trạm xe buýt là Cuối Công Viên Gia Định
 
