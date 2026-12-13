@@ -1,6 +1,8 @@
 ## hackvohantienBIDV
 - **Đề bài:**
+
 <img width="1090" height="276" alt="image" src="https://github.com/user-attachments/assets/05273138-a348-4db8-84f4-e03ebb2c950d" />
+
 Tải về tại đây: [hackvohantienbidv.tar](./RE/hackvohantienbidv.tar)
 
 
