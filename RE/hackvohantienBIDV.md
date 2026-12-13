@@ -51,7 +51,8 @@ for i in range(len(ENC)):
     a = ENC[i] ^ ord(KEY[i % len(KEY)])
     print(chr(a), end="")
 ```
-***=> Tìm được phần đầu là `3z_1nf1n`***
+***=> Tìm được phần đầu là `3z_1nf1n`***\
+<br>
 
 **Phân tích hàm `checkPart2`**
 
