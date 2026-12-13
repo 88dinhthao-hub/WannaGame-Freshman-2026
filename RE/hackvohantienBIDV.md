@@ -8,8 +8,11 @@ Tải đề ở đây: [hackvohantienbidv.tar](./hackvohantienbidv.tar)\
 
 
 - Sau khi tải bài về và giải nén ta có được thư mục `hackvohantienbidv` chứa file `hackvohantienbidv.apk`
+  
 -Chạy lệnh file để kiểm tra biết được đây là file Android package (APK)
+
 -Vì file APK là 1 file nén nhiều file zip chứa nhiều file bên trong nên phải giải nén để kiểm tra strings
+
 <img width="915" height="156" alt="image" src="https://github.com/user-attachments/assets/417b15a8-77a9-4469-b9b2-abb9b161c068" />
 
 - Sau khi giải nén có được thư mục `extracted`, `cd extracted` tìm được file `classes.dex` là file chứa code
