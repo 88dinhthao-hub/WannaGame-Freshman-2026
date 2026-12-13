@@ -1,25 +1,30 @@
 ## Shu Bean is now famous !
 - **Đề bài:**
-<img width="1092" height="305" alt="image" src="https://github.com/user-attachments/assets/a10b3c86-8d14-4c67-a0da-2b81a600562a" />
-<img width="4861" height="9248" alt="20261102_130315" src="https://github.com/user-attachments/assets/201a24f9-2a91-429f-bfa4-99e0d8c38fa0" />
+<img width="1070" height="314" alt="image" src="https://github.com/user-attachments/assets/dbcb29bb-be37-4d86-9bd3-45500ad5cdb3" />
+<img width="2193" height="1501" alt="shu" src="https://github.com/user-attachments/assets/31ec16c7-6905-47b2-b59d-1d89d5c2242e" />
+
 
 
 - Đầu tiên đưa vào web [Exifdata.com](http://exifdata.com) để kiểm tra xem có tra ra được vị trí từ hình không.
 - Thấy được các dữ liệu về vị trí của tấm ảnh đã bị xóa.
-<img width="666" height="697" alt="image" src="https://github.com/user-attachments/assets/6d22d4cf-fbf0-45b3-910f-afc54c377f9f" />
-
+<img width="1293" height="1157" alt="image" src="https://github.com/user-attachments/assets/913e5a16-058c-4792-8002-4e4b1e44e17d" />
 
 
 - Tiếp theo, sử dụng tính năng tìm kiếm ảnh của google.
 - Chỉ hiện thông tin về đồ chơi
- <img width="682" height="941" alt="image" src="https://github.com/user-attachments/assets/2eb1ce8a-6f19-4303-a5e1-acdaf5bda502" />
+<img width="841" height="1298" alt="image" src="https://github.com/user-attachments/assets/52db4e72-31bf-46a4-a837-f80f6f2c4f2b" />
 
+- Cắt hình và tìm kiếm lại vẫn không kiếm được thông tin về địa điểm cũng như sự kiện 
+<img width="841" height="1298" alt="image" src="https://github.com/user-attachments/assets/690430a2-60a2-42e6-88a1-17bbe668d2c8" />
 
+- Zoom hình và kiếm được các thông tin:
+ 
+ 
+  - Sự kiện tổ chức ngày 1/11/2026
+  - Ở Trung Quốc (có chữ China bị che hết 1 nửa trên)
+  - Là 1 sự kiện liên quan đến AI (Accuracy, precision, recall, and F1-score)
 
-
-- Cắt hình và tìm kiếm lại
-<img width="660" height="934" alt="image" src="https://github.com/user-attachments/assets/7b237ade-f64b-4a05-a45e-00e56eefbb72" />
-
+ <img width="1420" height="154" alt="image" src="https://github.com/user-attachments/assets/49fb252e-88f1-4906-8ec3-6015c3539b9c" />
 
 - Đây là hồ Qingshan ở Hangzhou
   
