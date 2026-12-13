@@ -33,10 +33,12 @@
 - Biết được có các địa điểm có nhà chờ này là ở đường Điện Biên Phủ (tòa nhà Pearl Plaza), Hoàng Minh Giám (công viên Gia Định), Phạm Ngũ Lão (metro Bến Thành).
 - Tìm kiếm hình ảnh của từng nhà chờ ta thấy hình ảnh nhà chờ xe buýt ở công viên Gia Định là giống nhất.
 
-![Hình ảnh nhà chờ xe buýt ở công viên Gia Định](./images/cong-vien-gia-dinh.png)
+<img width="1082" height="711" alt="image" src="https://github.com/user-attachments/assets/1ca57275-39c4-417c-91ad-5a1ce2dde370" />
+
 *Hình ảnh nhà chờ xe buýt ở công viên Gia Định*
 
-![Hình ảnh Bus stop 1](./images/bus-stop-1.png)
+<img width="2560" height="1920" alt="bus_stop_1" src="https://github.com/user-attachments/assets/21d9e676-1374-4497-b08f-d2b14e25415d" />
+
 *Hình ảnh Bus stop 1*
 
 - Những điểm giống nhau:
@@ -46,10 +48,8 @@
   - Rào chắn
 - Trong những kết quả tìm được từ từ khóa trên ta biết được địa chỉ chi tiết của trạm xe buýt này là số 5 Hoàng Minh Giảm
 <img width="689" height="148" alt="image" src="https://github.com/user-attachments/assets/3cf4d1be-fef0-481f-8764-78e4b6b1bd01" />
+
 - Tìm kiếm theo địa chỉ trên ta có kết quả:
-
-
-
 <img width="685" height="332" alt="image" src="https://github.com/user-attachments/assets/7e413008-1d64-4c03-b5d9-2a2662cc992c" />
 
 => Tên của trạm xe buýt là Cuối Công Viên Gia Định
