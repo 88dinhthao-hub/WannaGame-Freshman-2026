@@ -24,6 +24,7 @@
 
 - Tiếp theo, sử dụng tính năng tìm kiếm ảnh của google.
 <img width="685" height="967" alt="image" src="https://github.com/user-attachments/assets/c1aeeb80-33da-4ff2-88e2-553c54bb059d" />
+
 - Biết được đây là nhà chờ xe buýt hiện đại mới. Search google từ khóa “nhà chờ xe buýt hiện đại ở Hồ Chí Minh”
 <img width="682" height="750" alt="image" src="https://github.com/user-attachments/assets/6d50f131-146c-4326-853d-6b86ebd4af65" />
 
