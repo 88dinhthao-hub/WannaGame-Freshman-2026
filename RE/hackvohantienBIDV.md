@@ -1,7 +1,7 @@
 ## hackvohantienBIDV
 - **Đề bài:**
 <img width="1090" height="276" alt="image" src="https://github.com/user-attachments/assets/05273138-a348-4db8-84f4-e03ebb2c950d" />
-Tải về tại đây: [hackvohantienBIDV.tar](./RE/hackvohantienBIDV.tar)
+Tải về tại đây: [hackvohantienbidv.tar](./RE/hackvohantienbidv.tar)
 
 
 - Đầu tiên đưa vào web [Exifdata.com](http://exifdata.com) để kiểm tra xem có tra ra được vị trí từ hình không.
