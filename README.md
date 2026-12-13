@@ -34,15 +34,16 @@
 - Tìm kiếm hình ảnh của từng nhà chờ ta thấy hình ảnh nhà chờ xe buýt ở công viên Gia Định là giống nhất.
 
 <img width="1082" height="711" alt="image" src="https://github.com/user-attachments/assets/1ca57275-39c4-417c-91ad-5a1ce2dde370" />
-
+<div align="center">
 *Hình ảnh nhà chờ xe buýt ở công viên Gia Định*
+</div>
+
+
 
 <img width="2560" height="1920" alt="bus_stop_1" src="https://github.com/user-attachments/assets/21d9e676-1374-4497-b08f-d2b14e25415d" />
 
 <div align="center">
-
 *Hình ảnh Bus stop 1*
-
 </div>
 
 - Những điểm giống nhau:
