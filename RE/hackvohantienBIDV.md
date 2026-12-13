@@ -34,7 +34,8 @@ Tải đề ở đây: [hackvohantienbidv.tar](./hackvohantienbidv.tar)\
 
 - Theo code, thấy được sau khi nhập input chương trình sẽ chạy hàm `Checker` để kiểm tra
 - Vào hàm `Checker` xem thì thấy hàm chia ra thành 2 hàm nhỏ nữa là `checkPart1` và `checkPart2`, và kiểm chứng được flag có format là `W1{...}` và có độ dài là `21`
-- Ngoài ra, code đã tạo 1 string khác loại bỏ phần `W1{}` chỉ lưu phần ở giữa, chia phần nội dung ở giữa `{}` làm 2 phần và truyền vào 2 hàm check nên ta chỉ cần tìm được input của 2 hàm check ghép lại là sẽ thành công tìm được flag của bài này.
+- Ngoài ra, code đã tạo 1 string khác loại bỏ phần `W1{}` chỉ lưu phần ở giữa, chia phần nội dung ở giữa `{}` làm 2 phần và truyền vào 2 hàm check nên ta chỉ cần tìm được input của 2 hàm check ghép lại là sẽ thành công tìm được flag của bài này.\
+<br>
   
 **Phân tích hàm `checkPart1`**
 
