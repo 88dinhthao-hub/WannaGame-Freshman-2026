@@ -1,7 +1,9 @@
 ## Where is Shu Bean
-- **Đề bài:**
+
+**Đề bài:**
 <img width="1092" height="305" alt="image" src="https://github.com/user-attachments/assets/a10b3c86-8d14-4c67-a0da-2b81a600562a" />
-<img width="4861" height="9248" alt="20261102_130315" src="https://github.com/user-attachments/assets/201a24f9-2a91-429f-bfa4-99e0d8c38fa0" />
+<img width="4861" height="9248" alt="20261102_130315" src="https://github.com/user-attachments/assets/201a24f9-2a91-429f-bfa4-99e0d8c38fa0" />\
+<br>
 
 
 - Đầu tiên đưa vào web [Exifdata.com](http://exifdata.com) để kiểm tra xem có tra ra được vị trí từ hình không.
@@ -25,4 +27,4 @@
   
 <img width="668" height="496" alt="image" src="https://github.com/user-attachments/assets/7b2b4fe9-f6fb-4034-8a1c-7150bbdec2ce" />
 
-- Flag: `W1{hangzhou_qiangshang_lake}`
+**=> Flag: `W1{hangzhou_qiangshang_lake}`**
