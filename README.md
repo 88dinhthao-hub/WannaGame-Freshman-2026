@@ -1,4 +1,4 @@
-<img width="1105" height="298" alt="image" src="https://github.com/user-attachments/assets/b748a253-71f3-4407-b966-0fd4be3d7a69" /><img width="1105" height="298" alt="image" src="https://github.com/user-attachments/assets/449c35ac-32f3-47e3-9403-a03e7d022254" /># WannaGame Freshman 2026
+# ***WannaGame Freshman 2026***
 
 ## Mảng Osint
 
