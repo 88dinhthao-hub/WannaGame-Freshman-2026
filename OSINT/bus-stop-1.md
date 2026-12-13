@@ -42,10 +42,10 @@ Hình ảnh Bus stop 1
   - Cây cối
   - Rào chắn
 - Trong những kết quả tìm được từ từ khóa trên ta biết được địa chỉ chi tiết của trạm xe buýt này là số 5 Hoàng Minh Giảm
-<img width="689" height="148" alt="image" src="https://github.com/user-attachments/assets/3cf4d1be-fef0-481f-8764-78e4b6b1bd01" />
+<img width="1037" height="200" alt="image" src="https://github.com/user-attachments/assets/35094d82-ab4a-4a26-b9b9-cad9dc997766" />
 
 - Tìm kiếm theo địa chỉ trên ta có kết quả:
-<img width="1037" height="200" alt="image" src="https://github.com/user-attachments/assets/35094d82-ab4a-4a26-b9b9-cad9dc997766" />
+<img width="2536" height="1274" alt="image" src="https://github.com/user-attachments/assets/32ff7960-113b-4208-944b-b2fb2a202866" />
 
 
 => Tên của trạm xe buýt là Cuối Công Viên Gia Định
