@@ -16,7 +16,6 @@ Tải đề ở đây: [hackvohantienbidv.tar](./hackvohantienbidv.tar)\
 
 - Sau khi giải nén có được thư mục `extracted`, `cd extracted` tìm được file `classes.dex` là file chứa code
   
-<img width="1016" height="89" alt="image" src="https://github.com/user-attachments/assets/6d798fba-9ad1-4db8-b75a-35e53a39aeac" />
 
 <img width="915" height="184" alt="image" src="https://github.com/user-attachments/assets/04bd4bc0-8f04-44ec-9603-01e9afe1db24" />
 
